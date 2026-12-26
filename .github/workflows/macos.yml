@@ -1,0 +1,26 @@
+name: macOS
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install radio libraries
+        run: brew install librtlsdr libusb
+      - name: Run offline tests
+        run: Scripts/build.sh test
+      - name: Build and verify application
+        run: |
+          Scripts/build.sh
+          codesign --verify --strict dist/WaveDial.app
+          plutil -lint dist/WaveDial.app/Contents/Info.plist

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>WaveDial</string>
+<key>CFBundleIdentifier</key><string>io.github.huanhuan5695.WaveDial</string>
+<key>CFBundleName</key><string>WaveDial</string>
+<key>CFBundleDisplayName</key><string>WaveDial</string>
+<key>CFBundleIconFile</key><string>Radio</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>28</string>
+<key>CFBundleShortVersionString</key><string>2.6.0</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

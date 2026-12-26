@@ -1,0 +1,38 @@
+name: Receiver report · 接收器实测
+description: Share a working setup or a reception problem. 分享设备实测结果或接收问题。
+title: "[Receiver] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and 中文 are welcome. Please omit serial numbers, precise locations, private communications and listening history.
+        请勿上传设备序列号、精确位置、私人通信或收听记录。
+  - type: input
+    id: hardware
+    attributes:
+      label: Receiver, tuner and antenna · 接收器、调谐器和天线
+      placeholder: RTL2832U + R820T, telescopic antenna
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Mac chip, macOS and WaveDial version · 芯片、系统与软件版本
+      placeholder: M2 / macOS 15 / WaveDial 2.6.0
+    validations:
+      required: true
+  - type: input
+    id: tuning
+    attributes:
+      label: Band, mode and settings · 波段、模式与设置
+      description: Include the front end for MW or SW. 中短波请说明低频接收路径。
+      placeholder: FM / WFM / 180 kHz / 精细
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What worked or failed? · 哪些功能正常，哪些有问题？
+      description: Include steps to reproduce a failure. 请写明操作过程和观察到的结果。
+    validations:
+      required: true

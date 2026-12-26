@@ -1,0 +1,13 @@
+.build/
+dist/
+.DS_Store
+*.xcuserstate
+work/
+*.sqlite*
+*.db
+*.iq
+*.wav
+.env*
+*.p12
+*.mobileprovision
+*.dSYM/
